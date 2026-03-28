@@ -109,4 +109,4 @@ if uploaded_file is not None:
 # ---------------------------------------------------------------------------
 
 st.markdown("---")
-st.caption("Creditfile Analyse Tool — intern gebruik")
+st.caption("Creditfile Analyse Tool — developed by NTR - intern gebruik")
